@@ -1,0 +1,3 @@
+psycopg2-binary
+hdfs
+apache-airflow-providers-apache-spark
